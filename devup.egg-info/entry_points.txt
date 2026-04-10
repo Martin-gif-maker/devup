@@ -1,0 +1,2 @@
+[console_scripts]
+devup = devup.main:app
